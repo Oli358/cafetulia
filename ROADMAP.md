@@ -1,28 +1,27 @@
 # Hoja de ruta
 
-> Última actualización: 1 de diciembre de 2026.
+> Última actualización: 21 de diciembre de 2026.
 > Sin fechas prometidas: el proyecto se construye con calma.
 
 ## Ahora
 
-- **v1.1 estable**: salas online, 2–4 jugadores, bots, lobby, tablero ilustrado, tres atmósferas, móvil y despliegue en Render.
-- **Personalización**: retratos ilustrados, nombres de fundador y aura de corazones.
-- **Calidad**: pruebas de motor, servidor y E2E; correcciones de comodines y modos de ayuda.
+- **v1.1 estable (en juego)**: salas online, 2–4 jugadores, bots, lobby, tablero ilustrado, tres atmósferas, móvil y despliegue en Render.
+- **v1.2.0 en preparación**: cuentas opcionales con mote, descarga y eliminación de datos, partidas persistentes, chat más vivo, pantalla de Novedades en el juego y una instalación más cuidada.
+- **Calidad**: pruebas de motor, servidor y flujo completo; correcciones de comodines y modos de ayuda.
 
 ## Siguiente
 
-- **Base de datos persistente**: conservar salas, historial y progreso entre reinicios.
-- **Automatizaciones**: tareas de la casa y mantenimiento del servicio.
-- **Logros**: retos, recompensas y pequeñas metas para las partidas.
+- **Progresión ligera**: logros, retos y pequeñas metas para las partidas.
+- **Cosméticos desbloqueables**: detalles de personalización para las mesas y los perfiles.
+- **Servidor propio**: dominio, despliegue en VPS y copias de seguridad para dejar atrás el plan gratuito.
 - **Más contenido**: nuevos detalles de personalización, mesas y ambientación.
 
 ## Ideas para más adelante
 
-- Cuentas sencillas y perfiles permanentes.
 - Modos de juego adicionales.
 - Más idiomas.
-- Cosméticos desbloqueables.
 - Una versión instalable aún más cuidada.
+- Tienda de cosméticos con monedas ganadas jugando.
 
 ## Lo que no cambia
 

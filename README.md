@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/cafetulia-lockup.webp" alt="Cafetulia — juego de mesa digital" width="380">
+  <img src="assets/cafetulia-isologo.png" alt="Cafetulia — juego de mesa digital" width="380">
 </p>
 
 <h1 align="center">Cafetulia</h1>
@@ -16,7 +16,7 @@
   <a href="PRENSA.md">Prensa</a>
 </p>
 
-> **Estado:** v1.1 estable · Proyecto de TFG 2026 · Código fuente privado.
+> **Estado:** v1.2.0 en preparación · v1.1 estable en juego · Proyecto de TFG 2026 · Código fuente privado.
 
 ---
 
@@ -30,7 +30,7 @@ El arte es original y cálido: papel, madera, latón, cerámica y un vaso de caf
 
 ## Características
 
-- **Online y sin instalación:** PWA jugable desde el navegador.
+- **Online y sin instalación:** PWA jugable desde el navegador e instalable como aplicación.
 - **2–4 jugadores:** salas privadas con código de 6 caracteres.
 - **Bots de la casa:** para completar mesa o jugar solo.
 - **Tres atmósferas:** Tertulia, Lluvia y Noche, con su propia luz, etiqueta y ambiente.
@@ -39,6 +39,19 @@ El arte es original y cálido: papel, madera, latón, cerámica y un vaso de caf
 - **Lobby de mesa preparada:** elige asiento, ajusta bots, tiempo y comensales.
 - **Móvil cuidado:** tabla de puntuaciones 2×2, cartas táctiles y aviso de orientación vertical.
 - **Cosas que molan:** nombres de fundador con aura, retratos ilustrados y una postal final de despedida.
+
+## Novedades de la v1.2.0 (en preparación)
+
+La próxima actualización, todavía en preparación, trae:
+
+- **Cuentas opcionales:** crea tu cuenta con tu usuario, tu correo y una contraseña; entra con el usuario o el correo que quieras y recupera tu contraseña si la olvidas.
+- **Tu mote:** elige cómo te ven en las mesas. Si no pones otro, se muestra tu usuario, y puedes cambiarlo hasta 3 veces cada 7 días.
+- **Tus datos, en tus manos:** descarga una copia de tu cuenta en un archivo o elimínala cuando quieras.
+- **Partidas persistentes:** las salas y partidas en curso se conservan aunque se reinicie el servicio.
+- **Chat más vivo:** contador de mensajes y avisos, e indicador de que alguien está escribiendo.
+- **Novedades dentro del juego:** la pantalla de novedades, ahora en la portada y en Ajustes.
+
+El detalle está en [DEVLOG.md](DEVLOG.md) y en las [notas de la versión v1.2.0](https://github.com/Oli358/cafetulia/releases/tag/v1.2.0).
 
 ## Capturas
 
@@ -67,12 +80,12 @@ El arte es original y cálido: papel, madera, latón, cerámica y un vaso de caf
 
 ## Hoja de ruta
 
-La versión actual es **v1.1**. Lo siguiente que queremos integrar:
+La versión pública actual es **v1.1**; la **v1.2.0** está en preparación. Después queremos integrar:
 
-- Base de datos persistente para conservar salas e historial.
-- Automatizaciones y tareas de la casa.
-- Logros y recompensas.
-- Más contenido y pequeños detalles de personalización.
+- Logros, retos y progresión ligera para las partidas.
+- Cosméticos desbloqueables y detalles de personalización.
+- Servidor propio (VPS), dominio y copias de seguridad.
+- Más contenido y pequeños detalles de ambientación.
 
 Sin fechas prometidas: el proyecto se está construyendo con calma y cuidado. Puedes seguir los avances en [DEVLOG.md](DEVLOG.md).
 
@@ -81,9 +94,9 @@ Sin fechas prometidas: el proyecto se está construyendo con calma y cuidado. Pu
 Cafetulia es una aplicación web:
 
 - **Cliente:** TypeScript, React, Vite, Tailwind CSS y Three.js para la escena 3D del vaso.
-- **Servidor:** Node.js, Express y SQLite.
+- **Servidor:** Node.js, Express y PostgreSQL 17.
 - **Pruebas:** Vitest y Playwright.
-- **Despliegue:** Render.
+- **Despliegue:** Render (y servidor propio en preparación).
 
 El **código fuente es privado**. Este repositorio es solo el escaparate público del juego: información, capturas, hoja de ruta y novedades.
 
