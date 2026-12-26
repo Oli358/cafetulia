@@ -2,6 +2,16 @@
 
 > Diario público del proyecto. Aquí apuntamos lo que va cambiando, sin entrar en detalles internos.
 
+## v1.2.3 — 26 de diciembre de 2026 · en preparación
+
+> Esta versión está en preparación; el juego público sigue en v1.1 hasta el próximo despliegue. Incluye todo lo de la v1.2.2, la v1.2.1 y la v1.2.0.
+
+- **Tu cuenta y tu avatar, en un solo botón**: en la portada, tu avatar y tu cuenta comparten ahora un mismo botón; al pulsarlo se abre un único panel donde cambias tu avatar, tu apodo y todo lo de tu cuenta, también si juegas como invitado.
+
+Arreglos:
+
+- Corregido el icono de Ajustes, que parecía un sol; ahora es una tuerca de seis caras.
+
 ## v1.2.2 — 26 de diciembre de 2026 · en preparación
 
 > Esta versión está en preparación; el juego público sigue en v1.1 hasta el próximo despliegue. Incluye todo lo de la v1.2.1 y la v1.2.0.
