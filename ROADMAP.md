@@ -1,12 +1,12 @@
 # Hoja de ruta
 
-> Última actualización: 21 de diciembre de 2026.
+> Última actualización: 26 de diciembre de 2026.
 > Sin fechas prometidas: el proyecto se construye con calma.
 
 ## Ahora
 
 - **v1.1 estable (en juego)**: salas online, 2–4 jugadores, bots, lobby, tablero ilustrado, tres atmósferas, móvil y despliegue en Render.
-- **v1.2.0 en preparación**: cuentas opcionales con mote, descarga y eliminación de datos, partidas persistentes, chat más vivo, pantalla de Novedades en el juego y una instalación más cuidada.
+- **v1.2.1 en preparación**: incluye lo de la v1.2.0 (cuentas opcionales con mote, descarga y eliminación de datos, partidas persistentes, chat más vivo, pantalla de Novedades en el juego y una instalación más cuidada) y añade sonidos renovados con instrumentos reales, una portada más fina, botones con hover y arreglos del comodín.
 - **Calidad**: pruebas de motor, servidor y flujo completo; correcciones de comodines y modos de ayuda.
 
 ## Siguiente

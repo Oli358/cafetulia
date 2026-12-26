@@ -2,6 +2,24 @@
 
 > Diario público del proyecto. Aquí apuntamos lo que va cambiando, sin entrar en detalles internos.
 
+## v1.2.1 — 26 de diciembre de 2026 · en preparación
+
+> Esta versión está en preparación; el juego público sigue en v1.1 hasta el próximo despliegue. Incluye todo lo de la v1.2.0.
+
+- **Sonidos nuevos con instrumentos de verdad**: los avisos de la partida y de los menús suenan con marimba, vibráfono, xilófono, arpa, campanas, trompeta con sordina, piano, flauta, fagot, kalimba y acordeón, cada uno con su carácter.
+- **Las monedas vuelven a sonar como siempre**: el tintineo original y su aviso de penalización se quedan tal cual te gustaban, y «Listo» gana cuerpo con un toque más profundo.
+- **Elegir ficha más a gusto**: un toque corto y claro de madera y xilófono al seleccionar una carta de la mano, pensado para repetirlo sin fatiga.
+- **Avisos más suaves**: el aviso de subtítulos de la partida es más corto y grave, y abrir o cerrar ventanas suena con dos notas de arpa tranquilas.
+- **Botones más vivos**: todos los botones muestran ahora la manita al pasar por encima, y los de la portada (tu cuenta, Entrar, Tutorial, Reglas y Novedades) se elevan con un halo cálido al señalarlos.
+- **Portada más fina**: el vaso ya no da un salto al abrir el menú de salas; gira y se coloca con suavidad.
+- **Ajustes más despejados**: menos texto explicativo y un único botón para cerrar.
+
+Arreglos:
+
+- Corregido el aviso de «Mesa completa» que aparecía en todas las casillas al elegir un comodín después de colocar una ficha normal.
+- Corregido el salto del vaso de la portada al abrir el menú de salas.
+- Mejorado el equilibrio de los sonidos de la interfaz y de la partida.
+
 ## v1.2.0 — 21 de diciembre de 2026 · en preparación
 
 > Esta versión está en preparación; el juego público sigue en v1.1 hasta el próximo despliegue.

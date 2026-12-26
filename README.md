@@ -16,7 +16,7 @@
   <a href="PRENSA.md">Prensa</a>
 </p>
 
-> **Estado:** v1.2.0 en preparación · v1.1 estable en juego · Proyecto de TFG 2026 · Código fuente privado.
+> **Estado:** v1.2.1 en preparación · v1.1 estable en juego · Proyecto de TFG 2026 · Código fuente privado.
 
 ---
 
@@ -40,18 +40,25 @@ El arte es original y cálido: papel, madera, latón, cerámica y un vaso de caf
 - **Móvil cuidado:** tabla de puntuaciones 2×2, cartas táctiles y aviso de orientación vertical.
 - **Cosas que molan:** nombres de fundador con aura, retratos ilustrados y una postal final de despedida.
 
-## Novedades de la v1.2.0 (en preparación)
+## Novedades de la v1.2.1 (en preparación)
 
 La próxima actualización, todavía en preparación, trae:
 
-- **Cuentas opcionales:** crea tu cuenta con tu usuario, tu correo y una contraseña; entra con el usuario o el correo que quieras y recupera tu contraseña si la olvidas.
-- **Tu mote:** elige cómo te ven en las mesas. Si no pones otro, se muestra tu usuario, y puedes cambiarlo hasta 3 veces cada 7 días.
-- **Tus datos, en tus manos:** descarga una copia de tu cuenta en un archivo o elimínala cuando quieras.
-- **Partidas persistentes:** las salas y partidas en curso se conservan aunque se reinicie el servicio.
-- **Chat más vivo:** contador de mensajes y avisos, e indicador de que alguien está escribiendo.
-- **Novedades dentro del juego:** la pantalla de novedades, ahora en la portada y en Ajustes.
+- **Sonidos nuevos con instrumentos de verdad:** los avisos de la partida y de los menús suenan con marimba, vibráfono, xilófono, arpa, campanas, trompeta con sordina, piano, flauta, fagot, kalimba y acordeón, cada uno con su carácter.
+- **Las monedas vuelven a sonar como siempre:** el tintineo original y su aviso de penalización se quedan tal cual te gustaban, y «Listo» gana cuerpo con un toque más profundo.
+- **Elegir ficha más a gusto:** un toque corto y claro de madera y xilófono al seleccionar una carta de la mano, pensado para repetirlo sin fatiga.
+- **Avisos más suaves:** el aviso de subtítulos de la partida es más corto y grave, y abrir o cerrar ventanas suena con dos notas de arpa tranquilas.
+- **Botones más vivos:** todos los botones muestran ahora la manita al pasar por encima, y los de la portada (tu cuenta, Entrar, Tutorial, Reglas y Novedades) se elevan con un halo cálido al señalarlos.
+- **Portada más fina:** el vaso ya no da un salto al abrir el menú de salas; gira y se coloca con suavidad.
+- **Ajustes más despejados:** menos texto explicativo y un único botón para cerrar.
 
-El detalle está en [DEVLOG.md](DEVLOG.md) y en las [notas de la versión v1.2.0](https://github.com/Oli358/cafetulia/releases/tag/v1.2.0).
+Arreglos:
+
+- Corregido el aviso de «Mesa completa» que aparecía en todas las casillas al elegir un comodín después de colocar una ficha normal.
+- Corregido el salto del vaso de la portada al abrir el menú de salas.
+- Mejorado el equilibrio de los sonidos de la interfaz y de la partida.
+
+La v1.2.1 incluye además todo lo anunciado para la v1.2.0: cuentas opcionales con mote, descarga y eliminación de datos, partidas persistentes, chat más vivo y Novedades dentro del juego. El detalle está en [DEVLOG.md](DEVLOG.md) y en las [notas de la versión v1.2.1](https://github.com/Oli358/cafetulia/releases/tag/v1.2.1).
 
 ## Capturas
 
@@ -80,7 +87,7 @@ El detalle está en [DEVLOG.md](DEVLOG.md) y en las [notas de la versión v1.2.0
 
 ## Hoja de ruta
 
-La versión pública actual es **v1.1**; la **v1.2.0** está en preparación. Después queremos integrar:
+La versión pública actual es **v1.1**; la **v1.2.1** está en preparación. Después queremos integrar:
 
 - Logros, retos y progresión ligera para las partidas.
 - Cosméticos desbloqueables y detalles de personalización.
@@ -104,6 +111,7 @@ El **código fuente es privado**. Este repositorio es solo el escaparate públic
 
 - **Arte, diseño, código y textos:** equipo de Cafetulia.
 - **Modelos 3D de grano de café, canela y anís:** [Poly by Google](https://poly.pizza/), licencia [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/), vía Poly Pizza.
+- **Sonido:** efectos con muestras de instrumentos de MuseScore General SoundFont (MIT/CC0).
 - **Tipografías:** Fraunces y Nunito Sans (SIL Open Font License).
 
 ## Licencia
