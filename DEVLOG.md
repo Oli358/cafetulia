@@ -2,6 +2,20 @@
 
 > Diario público del proyecto. Aquí apuntamos lo que va cambiando, sin entrar en detalles internos.
 
+## v1.2.4 — 26 de diciembre de 2026 · en preparación
+
+> Esta versión está en preparación; el juego público sigue en v1.1 hasta el próximo despliegue. Incluye todo lo de la v1.2.3, la v1.2.2, la v1.2.1 y la v1.2.0.
+
+- **El vaso de la portada suena al girar**: al cambiar de mundo arrastrando o con la rueda se oye el mismo toque que al elegir una pestaña.
+- **Comodines con brillo**: los comodines de tu mano y los sentados en el tablero llevan una lámina iridiscente en la parte superior, con un pequeño destello al pulsarlos y al usarlos en una mesa.
+- **Tu mote, desde tu ficha**: si tienes cuenta, el nombre de la mesa ya no se edita en la carta de reservas; pulsa «Tu ficha» y cámbialo cómodamente desde tu cuenta. Si juegas como invitado, sigues escribiendo tu apodo ahí mismo.
+
+Arreglos:
+
+- Avatar centrado en el botón de cuenta de la portada.
+- Corregido el salto del vaso al abrir el menú por primera vez: ahora se desliza con suavidad aunque la primera carga vaya algo lenta. Si la escena 3D tarda en llegar, aparece con un fundido en vez de cambiar de golpe.
+- Si la página tarda en cargar, ahora aparece un aviso con un botón para recargar en lugar de quedarse en blanco a los diez segundos.
+
 ## v1.2.3 — 26 de diciembre de 2026 · en preparación
 
 > Esta versión está en preparación; el juego público sigue en v1.1 hasta el próximo despliegue. Incluye todo lo de la v1.2.2, la v1.2.1 y la v1.2.0.

@@ -16,7 +16,7 @@
   <a href="PRENSA.md">Prensa</a>
 </p>
 
-> **Estado:** v1.2.3 en preparación · v1.1 estable en juego · Proyecto de TFG 2026 · Código fuente privado.
+> **Estado:** v1.2.4 en preparación · v1.1 estable en juego · Proyecto de TFG 2026 · Código fuente privado.
 
 ---
 
@@ -40,17 +40,21 @@ El arte es original y cálido: papel, madera, latón, cerámica y un vaso de caf
 - **Móvil cuidado:** tabla de puntuaciones 2×2, cartas táctiles y aviso de orientación vertical.
 - **Cosas que molan:** nombres de fundador con aura, retratos ilustrados y una postal final de despedida.
 
-## Novedades de la v1.2.3 (en preparación)
+## Novedades de la v1.2.4 (en preparación)
 
 La próxima actualización, todavía en preparación, trae:
 
-- **Tu cuenta y tu avatar, en un solo botón:** en la portada, tu avatar y tu cuenta comparten ahora un mismo botón; al pulsarlo se abre un único panel donde cambias tu avatar, tu apodo y todo lo de tu cuenta, también si juegas como invitado.
+- **El vaso de la portada suena al girar:** al cambiar de mundo arrastrando o con la rueda se oye el mismo toque que al elegir una pestaña.
+- **Comodines con brillo:** los comodines de tu mano y los sentados en el tablero llevan una lámina iridiscente en la parte superior, con un pequeño destello al pulsarlos y al usarlos en una mesa.
+- **Tu mote, desde tu ficha:** si tienes cuenta, el nombre de la mesa ya no se edita en la carta de reservas; pulsa «Tu ficha» y cámbialo cómodamente desde tu cuenta. Si juegas como invitado, sigues escribiendo tu apodo ahí mismo.
 
 Arreglos:
 
-- Corregido el icono de Ajustes, que parecía un sol; ahora es una tuerca de seis caras.
+- Avatar centrado en el botón de cuenta de la portada.
+- Corregido el salto del vaso al abrir el menú por primera vez: ahora se desliza con suavidad aunque la primera carga vaya algo lenta. Si la escena 3D tarda en llegar, aparece con un fundido en vez de cambiar de golpe.
+- Si la página tarda en cargar, ahora aparece un aviso con un botón para recargar en lugar de quedarse en blanco a los diez segundos.
 
-La v1.2.3 incluye además todo lo de la v1.2.2 (nueva fanfarria de victoria «Victoria» y la nota de vibración en iPhone), lo de la v1.2.1 (sonidos renovados con instrumentos reales, monedas de siempre, elegir ficha más a gusto, avisos suaves, botones más vivos, portada más fina, ajustes más despejados y los arreglos del comodín y del vaso) y lo de la v1.2.0 (cuentas opcionales con mote, descarga y eliminación de datos, partidas persistentes, chat más vivo y Novedades dentro del juego). El detalle está en [DEVLOG.md](DEVLOG.md) y en las [notas de la versión v1.2.3](https://github.com/Oli358/cafetulia/releases/tag/v1.2.3).
+La v1.2.4 incluye además todo lo de la v1.2.3 (cuenta y avatar en un solo botón, ficha de invitado e icono de Ajustes en forma de tuerca), la v1.2.2 (nueva fanfarria de victoria «Victoria» y nota de vibración en iPhone), la v1.2.1 (sonidos renovados con instrumentos reales, monedas de siempre, elegir ficha más a gusto, avisos suaves, botones más vivos, portada más fina, ajustes más despejados y los arreglos del comodín y del vaso) y la v1.2.0 (cuentas opcionales con mote, descarga y eliminación de datos, partidas persistentes, chat más vivo y Novedades dentro del juego). El detalle está en [DEVLOG.md](DEVLOG.md) y en las [notas de la versión v1.2.4](https://github.com/Oli358/cafetulia/releases/tag/v1.2.4).
 
 ## Capturas
 
@@ -79,7 +83,7 @@ La v1.2.3 incluye además todo lo de la v1.2.2 (nueva fanfarria de victoria «Vi
 
 ## Hoja de ruta
 
-La versión pública actual es **v1.1**; la **v1.2.3** está en preparación. Después queremos integrar:
+La versión pública actual es **v1.1**; la **v1.2.4** está en preparación. Después queremos integrar:
 
 - Logros, retos y progresión ligera para las partidas.
 - Cosméticos desbloqueables y detalles de personalización.
