@@ -6,7 +6,7 @@
 ## Ahora
 
 - **v1.1 estable (en juego)**: salas online, 2–4 jugadores, bots, lobby, tablero ilustrado, tres atmósferas, móvil y despliegue en Render.
-- **v1.2.1 en preparación**: incluye lo de la v1.2.0 (cuentas opcionales con mote, descarga y eliminación de datos, partidas persistentes, chat más vivo, pantalla de Novedades en el juego y una instalación más cuidada) y añade sonidos renovados con instrumentos reales, una portada más fina, botones con hover y arreglos del comodín.
+- **v1.2.2 en preparación**: incluye lo de la v1.2.1 (sonidos renovados con instrumentos reales, una portada más fina, botones con hover, ajustes más despejados y arreglos del comodín) y lo de la v1.2.0 (cuentas opcionales con mote, descarga y eliminación de datos, partidas persistentes, chat más vivo y pantalla de Novedades en el juego), y añade la nueva fanfarria de victoria «Victoria» y la nota de vibración en iPhone.
 - **Calidad**: pruebas de motor, servidor y flujo completo; correcciones de comodines y modos de ayuda.
 
 ## Siguiente

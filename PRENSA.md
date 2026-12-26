@@ -6,7 +6,7 @@
 - **Tipo:** juego digital cozy de tertulia y café
 - **Jugadores:** 2–4
 - **Plataforma:** navegador / PWA (móvil y PC)
-- **Estado:** v1.1 estable en juego, v1.2.1 en preparación, en desarrollo activo
+- **Estado:** v1.1 estable en juego, v1.2.2 en preparación, en desarrollo activo
 - **Web:** <https://cafetulia.onrender.com>
 - **Repositorio público:** <https://github.com/Oli358/cafetulia>
 - **Contacto:** [@Oli358](https://github.com/Oli358)
@@ -21,7 +21,7 @@ Cafetulia es un juego digital cozy inspirado en los clásicos juegos de mesa de 
 
 La experiencia está cuidada al detalle: portada 3D con un vaso de café que se gira para cambiar de mundo, tres atmósferas (Tertulia, Lluvia y Noche), tablero ilustrado, lobby de mesa preparada y una postal final de despedida.
 
-Se juega desde el navegador, sin instalar nada, en móvil o PC. El servidor es la autoridad de la partida y valida cada jugada. La próxima versión (v1.2.1, en preparación) añade cuentas opcionales con mote, descarga y eliminación de datos, partidas persistentes, chat más vivo, novedades dentro del juego y sonidos renovados con instrumentos reales.
+Se juega desde el navegador, sin instalar nada, en móvil o PC. El servidor es la autoridad de la partida y valida cada jugada. La próxima versión (v1.2.2, en preparación) añade cuentas opcionales con mote, descarga y eliminación de datos, partidas persistentes, chat más vivo, novedades dentro del juego, sonidos renovados con instrumentos reales y una nueva fanfarria de victoria.
 
 ## Características para medios
 
@@ -31,8 +31,8 @@ Se juega desde el navegador, sin instalar nada, en móvil o PC. El servidor es l
 - Tres atmósferas con luz, etiqueta y ambiente propios.
 - Arte original de papel, madera, latón y cerámica.
 - PWA y diseño móvil cuidado.
-- Cuentas opcionales con mote, descarga y eliminación de datos y partidas persistentes (v1.2.1, en preparación).
-- Sonido renovado con instrumentos reales y una portada más cuidada (v1.2.1, en preparación).
+- Cuentas opcionales con mote, descarga y eliminación de datos y partidas persistentes (v1.2.2, en preparación).
+- Sonido renovado con instrumentos reales, nueva fanfarria de victoria y una portada más cuidada (v1.2.2, en preparación).
 - Proyecto de TFG 2026, en evolución.
 
 ## Capturas

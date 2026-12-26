@@ -2,6 +2,16 @@
 
 > Diario público del proyecto. Aquí apuntamos lo que va cambiando, sin entrar en detalles internos.
 
+## v1.2.2 — 26 de diciembre de 2026 · en preparación
+
+> Esta versión está en preparación; el juego público sigue en v1.1 hasta el próximo despliegue. Incluye todo lo de la v1.2.1 y la v1.2.0.
+
+- **Victoria renovada**: la fanfarria por defecto al terminar una partida es ahora «Victoria», una fanfarria clásica de trompeta, metales, tuba, campanilla y redoble de caja.
+
+Arreglos:
+
+- Devuelta la nota sobre la vibración en iPhone dentro de Ajustes.
+
 ## v1.2.1 — 26 de diciembre de 2026 · en preparación
 
 > Esta versión está en preparación; el juego público sigue en v1.1 hasta el próximo despliegue. Incluye todo lo de la v1.2.0.

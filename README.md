@@ -16,7 +16,7 @@
   <a href="PRENSA.md">Prensa</a>
 </p>
 
-> **Estado:** v1.2.1 en preparación · v1.1 estable en juego · Proyecto de TFG 2026 · Código fuente privado.
+> **Estado:** v1.2.2 en preparación · v1.1 estable en juego · Proyecto de TFG 2026 · Código fuente privado.
 
 ---
 
@@ -40,25 +40,17 @@ El arte es original y cálido: papel, madera, latón, cerámica y un vaso de caf
 - **Móvil cuidado:** tabla de puntuaciones 2×2, cartas táctiles y aviso de orientación vertical.
 - **Cosas que molan:** nombres de fundador con aura, retratos ilustrados y una postal final de despedida.
 
-## Novedades de la v1.2.1 (en preparación)
+## Novedades de la v1.2.2 (en preparación)
 
 La próxima actualización, todavía en preparación, trae:
 
-- **Sonidos nuevos con instrumentos de verdad:** los avisos de la partida y de los menús suenan con marimba, vibráfono, xilófono, arpa, campanas, trompeta con sordina, piano, flauta, fagot, kalimba y acordeón, cada uno con su carácter.
-- **Las monedas vuelven a sonar como siempre:** el tintineo original y su aviso de penalización se quedan tal cual te gustaban, y «Listo» gana cuerpo con un toque más profundo.
-- **Elegir ficha más a gusto:** un toque corto y claro de madera y xilófono al seleccionar una carta de la mano, pensado para repetirlo sin fatiga.
-- **Avisos más suaves:** el aviso de subtítulos de la partida es más corto y grave, y abrir o cerrar ventanas suena con dos notas de arpa tranquilas.
-- **Botones más vivos:** todos los botones muestran ahora la manita al pasar por encima, y los de la portada (tu cuenta, Entrar, Tutorial, Reglas y Novedades) se elevan con un halo cálido al señalarlos.
-- **Portada más fina:** el vaso ya no da un salto al abrir el menú de salas; gira y se coloca con suavidad.
-- **Ajustes más despejados:** menos texto explicativo y un único botón para cerrar.
+- **Victoria renovada:** la fanfarria por defecto al terminar una partida es ahora «Victoria», una fanfarria clásica de trompeta, metales, tuba, campanilla y redoble de caja.
 
 Arreglos:
 
-- Corregido el aviso de «Mesa completa» que aparecía en todas las casillas al elegir un comodín después de colocar una ficha normal.
-- Corregido el salto del vaso de la portada al abrir el menú de salas.
-- Mejorado el equilibrio de los sonidos de la interfaz y de la partida.
+- Devuelta la nota sobre la vibración en iPhone dentro de Ajustes.
 
-La v1.2.1 incluye además todo lo anunciado para la v1.2.0: cuentas opcionales con mote, descarga y eliminación de datos, partidas persistentes, chat más vivo y Novedades dentro del juego. El detalle está en [DEVLOG.md](DEVLOG.md) y en las [notas de la versión v1.2.1](https://github.com/Oli358/cafetulia/releases/tag/v1.2.1).
+La v1.2.2 incluye además todo lo de la v1.2.1 (sonidos renovados con instrumentos reales, monedas de siempre, elegir ficha más a gusto, avisos suaves, botones más vivos, portada más fina, ajustes más despejados y los arreglos del comodín y del vaso) y lo de la v1.2.0 (cuentas opcionales con mote, descarga y eliminación de datos, partidas persistentes, chat más vivo y Novedades dentro del juego). El detalle está en [DEVLOG.md](DEVLOG.md) y en las [notas de la versión v1.2.2](https://github.com/Oli358/cafetulia/releases/tag/v1.2.2).
 
 ## Capturas
 
@@ -87,7 +79,7 @@ La v1.2.1 incluye además todo lo anunciado para la v1.2.0: cuentas opcionales c
 
 ## Hoja de ruta
 
-La versión pública actual es **v1.1**; la **v1.2.1** está en preparación. Después queremos integrar:
+La versión pública actual es **v1.1**; la **v1.2.2** está en preparación. Después queremos integrar:
 
 - Logros, retos y progresión ligera para las partidas.
 - Cosméticos desbloqueables y detalles de personalización.
