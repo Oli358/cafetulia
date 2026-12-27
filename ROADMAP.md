@@ -6,7 +6,7 @@
 ## Ahora
 
 - **v1.1 estable (en juego)**: salas online, 2–4 jugadores, bots, lobby, tablero ilustrado, tres atmósferas, móvil y despliegue en Render.
-- **v1.2.4 en preparación**: incluye lo de la v1.2.3 (cuenta y avatar en un solo botón, ficha de invitado e icono de Ajustes en forma de tuerca), lo de la v1.2.2 (nueva fanfarria de victoria «Victoria» y la nota de vibración en iPhone), lo de la v1.2.1 (sonidos renovados con instrumentos reales, una portada más fina, botones con hover, ajustes más despejados y arreglos del comodín) y lo de la v1.2.0 (cuentas opcionales con mote, descarga y eliminación de datos, partidas persistentes, chat más vivo y pantalla de Novedades en el juego), y añade sonido al girar el vaso, comodines con lámina iridiscente y destello al pulsarlos y usarlos, el cambio de mote desde «Tu ficha» (solo los invitados lo editan en la carta), el avatar centrado en el botón de cuenta, el arreglo del salto del vaso al abrir el menú por primera vez y un aviso con botón de recarga si la página tarda en cargar.
+- **v1.2.5 en preparación**: incluye lo de la v1.2.4 (sonido al girar el vaso, comodines con lámina iridiscente y destellos, cambio de mote desde «Tu ficha», avatar centrado y aviso con botón de recarga si la página tarda), lo de la v1.2.3, la v1.2.2, la v1.2.1 y la v1.2.0, y añade la portada más ligera: el vaso 3D aparece ya quieto en su sitio, sin encogerse ni recolocarse, y se corrige el salto del vaso al hacer el primer scroll (la escena 3D ya no se escala en la animación de entrada).
 - **Calidad**: pruebas de motor, servidor y flujo completo; correcciones de comodines y modos de ayuda.
 
 ## Siguiente
