@@ -6,11 +6,11 @@
 
 > Esta versión está en preparación; el juego público sigue en v1.1 hasta el próximo despliegue. Incluye todo lo de la v1.2.4, la v1.2.3, la v1.2.2, la v1.2.1 y la v1.2.0.
 
-- **La portada se revela más ligera**: los textos y botones siguen entrando escalonados, pero el vaso 3D aparece ya quieto en su sitio, sin encogerse ni recolocarse.
+- **Revelado más ligero**: los textos y botones siguen entrando escalonados, pero el vaso 3D aparece ya quieto en su sitio, sin encogerse.
 
 Arreglos:
 
-- **Vaso sin saltos al cargar**: corregido el salto del vaso al hacer el primer scroll: la escena 3D ya no se escala en la animación de entrada, que era la causa del tirón.
+- **Vaso sin saltos al cargar**: corregido el salto del vaso al deslizar la portada por primera vez: la escena 3D ya no se encoge en la animación de entrada, que era la causa del tirón.
 
 ## v1.2.4 — 26 de diciembre de 2026 · en preparación
 

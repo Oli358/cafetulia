@@ -44,11 +44,11 @@ El arte es original y cálido: papel, madera, latón, cerámica y un vaso de caf
 
 La próxima actualización, todavía en preparación, trae:
 
-- **La portada se revela más ligera:** los textos y botones siguen entrando escalonados, pero el vaso 3D aparece ya quieto en su sitio, sin encogerse ni recolocarse.
+- **Revelado más ligero:** los textos y botones siguen entrando escalonados, pero el vaso 3D aparece ya quieto en su sitio, sin encogerse.
 
 Arreglos:
 
-- **Vaso sin saltos al cargar:** corregido el salto del vaso al hacer el primer scroll: la escena 3D ya no se escala en la animación de entrada, que era la causa del tirón.
+- **Vaso sin saltos al cargar:** corregido el salto del vaso al deslizar la portada por primera vez: la escena 3D ya no se encoge en la animación de entrada, que era la causa del tirón.
 
 La v1.2.5 incluye además todo lo de la v1.2.4 (sonido al girar el vaso, comodines con brillo iridiscente y destellos, cambio de mote desde tu ficha, avatar centrado y aviso con Recargar si la carga no llega), lo de la v1.2.3 (cuenta y avatar en un solo botón, ficha de invitado e icono de Ajustes en forma de tuerca), la v1.2.2 (nueva fanfarria de victoria «Victoria» y nota de vibración en iPhone), la v1.2.1 (sonidos renovados con instrumentos reales, monedas de siempre, elegir ficha más a gusto, avisos suaves, botones más vivos, portada más fina, ajustes más despejados y los arreglos del comodín y del vaso) y la v1.2.0 (cuentas opcionales con mote, descarga y eliminación de datos, partidas persistentes, chat más vivo y Novedades dentro del juego). El detalle está en [DEVLOG.md](DEVLOG.md) y en las [notas de la versión v1.2.5](https://github.com/Oli358/cafetulia/releases/tag/v1.2.5).
 

@@ -31,7 +31,7 @@ Se juega desde el navegador, sin instalar nada, en móvil o PC. El servidor es l
 - Tres atmósferas con luz, etiqueta y ambiente propios.
 - Arte original de papel, madera, latón y cerámica.
 - PWA y diseño móvil cuidado.
-- Portada más ligera: el vaso 3D aparece ya quieto en su sitio, sin salto al hacer el primer scroll (v1.2.5, en preparación).
+- Revelado más ligero: el vaso 3D aparece ya quieto en su sitio, sin encogerse ni dar un salto al deslizar la portada por primera vez (v1.2.5, en preparación).
 - Sonido al girar el vaso de la portada, comodines con brillo iridiscente y destellos, cambio de mote desde la ficha y aviso de recarga si la página tarda (v1.2.5, en preparación).
 - Cuenta y avatar en un solo botón, con avatar, apodo y cuenta en un mismo panel (v1.2.5, en preparación).
 - Cuentas opcionales con mote, descarga y eliminación de datos y partidas persistentes (v1.2.5, en preparación).
